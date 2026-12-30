@@ -1,0 +1,2 @@
+# Design-of-413-kWp-Grid-Connected-Rooftop-PV-Plant-Bogura-Bangladesh
+Design and PVsyst simulation of a rooftop solar plant on three poultry sheds at Nourish Poultry &amp; Hatchery Ltd., Naishimul, Sherpur, Bogura (24.586° N, 89.398° E).  The work covers string sizing, MPPT and inverter allocation, DC and AC cable sizing, earthing, lightning protection, and an hourly energy simulation in PVsyst 8.1.8. 
